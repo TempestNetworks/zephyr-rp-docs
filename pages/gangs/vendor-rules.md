@@ -7,48 +7,77 @@ Vendor and blueprint access is restricted based on your crew's tier, and misuse 
 **🛒 Who Can Hold What?**
 
 * **Crews**
-  * May hold  a **Tier 1 Vendor**
+  * May hold one **T1 Vendor** and One **Ammo Vendor** OR **Armor vendor**
 * **Organisations**
-  * May hold **either one Tier 2 vendor** _or_ **one Tier 3 vendor**
+  * May hold either one **Tier 2 Vendor** _or_ one **Tier 3 vendor** AND One **Ammo Vendor** OR **Armor vendor**
 * **Syndicated**
-  * May hold **both Tier 2 and Tier 3 vendors** at the same time
-
+  * May hold **both Tier 2 and Tier 3 vendors** at the same time OR one **Weapon vendor** and one **Armor** OR one **ammo vendor** at the same time.
+* Owning one Ammunition Vendor and one Armour Vendor counts as two vendors.
 ***
 
 # 🏪 Vendor Claiming Rules
 
-## 📸 Gather Evidence
+Initiating a Declaration
 
-Evidence can include:
+**Vendor Engagement**
 
-- Sufficient photographic evidence of crew members approaching and interacting with the vendor, such as knocking on the vendor's door.
-- Photographing players at the vendor while the NPC is conducting a transaction.
+-A gang wishing to initiate a dec must first locate the current vendor's entrance/door.
+-The attacking gang must identify and kidnap at least one recognised member of the current vendor owner's leadership.
+-The kidnapped leadership member must be transported to the vendor door that you believe they own and forced to open it (if it is their door, they are obligated to knock).
+-The dec engagement officially commences once the vendor door has been opened.
+-The defending gang has until the vendor ped exits the building to eliminate the attacking gang and prevent the vendor takeover from being completed (5 minutes).
+-The attacking gang must maintain control of the situation until the vendor ped exits the building.
+-If the attacking gang is completely eliminated before the vendor ped exits, the dec is considered unsuccessful.
+-If the vendor ped exits the building before the attacking gang is completely eliminated, the dec is considered successful.
+-The outcome of the engagement is determined by the vendor ped exiting the building, not by the subsequent recovery of the kidnapped individual.
+-If the vendor ped does not exit the building (visual glitch, bugged etc) the dec outcome will be finalised by the wiping of either the attacking or defending gang.
 
-The evidence must clearly identify the gang and demonstrate ownership/use of the vendor.
+**Additional Conditions**
 
----
-
-## 📑 Submit Evidence
-
-Present all evidence to Madrazo for review and approval.
-
-
-A Vendor War cannot proceed until Madrazo has signed off on the evidence.
-
+The attacking gang is permitted to revive the kidnapped leadership member where necessary to continue the dec.
+The attacking gang must ensure the kidnapped individual is released following the engagement.
+All participants must comply with their applicable hostile caps.
+All hostile interactions must be conducted in approved gang clothing and identifiers.
+If the defending group lies about the door not being their vendor door, Gang Staff will issue the dec as successful and proceed as normal with a dec meeting. The lying gang will receive a monetary punishment as determined by Gang Staff. 
 
 ---
 
 ## 🤝 Declaration Meeting
 
-Once the evidence has been approved, both gangs must attend a non-hostile meeting.
+-Madrazo’s are no longer required to attend dec meetings.
+-If the attacking gang successfully completes the vendor engagement, a formal meeting must be arranged between both gangs.
+-During this meeting, the attacking gang will formally declare the dec and both gangs will discuss and establish the terms of the declaration.
 
-The terms of meeting should be done in front of at least **1 Hierarchy Madrazo** to ensure the meeting flows and reaches a result.
+**The formal dec will consist of three demands**
 
-During this meeting:
+-Monetary Demand: An amount equivalent to two days' worth of BPs.
+-Item Demand: One item or item category, such as gold, silver or vendor BPs, where applicable i.e.1000 gold/silver or 10 vendor BP’s (please be reasonable with the amounts for this demand, Gang Staff will request this to be changed if amounts are too high or unreasonable).
+-Roleplay Consequence: One roleplay-based consequence, such as singing a song publicly, public apology or having the gang’s head shaved for one hour.
+-The defending gang will receive two non-negotiable demands, and the attacking gang will receive one non-negotiable demand.
+-The demands must be established during the formal meeting and clearly documented.
+-Both gangs must establish the applicable KOS conditions, including permitted engagement times, duration and any restrictions.
 
-- The declaration will be formally confirmed.
-- Both parties will discuss and agree on the terms of the conflict.
-- Any questions or concerns should be addressed before hostilities begin.
+**Formal Dec Submission & Approval**
+-Following the formal meeting, the attacking gang must post the dec in the designated Dec Discord channel.
+-The declaration must include the names of both gangs, the outcome of the in-city engagement, all agreed demands and the proposed KOS conditions.
+-The opposing gang must acknowledge the dec using a checkmark reaction (✅) in the designated dec channel before Gang Staff can review the declaration.
+-Gang Staff will review the declaration and determine whether it is approved or denied.
+-A dec cannot be officially finalised, and the agreed KOS conditions cannot commence, until Gang Staff has provided approval.
+-Both gangs must comply with the approved terms once the declaration has been authorised.
+
+**Counter-Dec**
+
+Following a successful dec, the defending gang may issue a Counter-Dec against the attacking gang.
+
+**A Counter-Dec must consist of the following:**
+
+-Monetary Demand: An amount equivalent to two days' worth of BPs.
+-Item Demand: One item or item category, such as gold, silver or vendor BPs, where applicable i.e.1000 gold/silver or 10 vendor BP’s (please be reasonable with the amounts for this demand, Gang Staff will request this to be changed if amounts are too high or unreasonable).
+-Roleplay Consequence: One roleplay-based consequence, such as singing a song publicly, public apology or having the gang’s head shaved for one hour.
+-Additional Financial Penalty: An additional $10,000,000, payable on top of any money or items already lost, taken or surrendered during the original dec.
+
+-All Counter-Dec demands must be documented and approved by Gang Staff before enforcement.
+-A Counter-Dec does not automatically authorise further hostilities or create a new KOS. Any additional hostile arrangements must be separately agreed upon and approved by Gang Staff.
 
 ---
 
@@ -76,9 +105,8 @@ The vendor NPC (ped) at the vendor door is the claim objective.
 
 ### Defending Gang
 
-- Spawns at their compound/area.
-- Will start the claiming at the vendor door and begin collecting claim progress immediately.
-- Respawns will be at their compound/area.
+- Will start the claiming at the vendor door and begin collecting claim progress after the initial sixty second setup timer.
+- Respawns will be at Staff discretion.
 
 ### Attacking Gang
 
@@ -112,7 +140,7 @@ If the defending gang successfully holds the vendor:
 
 If the attacking gang loses the claim:
 
-- They may not declare on the same vendor again for **3 days**.
+- They may not declare on the same vendor again for **7 days**.
 - The vendor door will also be moved.
 
 ---
