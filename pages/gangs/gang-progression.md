@@ -10,8 +10,8 @@ Each level unlocks greater privileges, larger rosters, increased hostile capacit
 
 _Your first step into the criminal world. All eyes are on you._
 
-* **10-member** roster cap
-* **8-member** hostile cap
+* **16-member** roster cap
+* **12-member** hostile cap
 
 ***
 
@@ -19,8 +19,8 @@ _Your first step into the criminal world. All eyes are on you._
 
 Recognised. Known. You’re beginning to make waves.
 
-* 10-member roster cap
-* 8-member hostile cap
+* 16-member roster cap
+* 12-member hostile cap
 * 3 custom clothing pieces (e.g. Jacket, Shirt, Pants & Tac Vest)
 * Up to 2 approved colourways per clothing piece (All Colourways must include your groups main colour)
 
@@ -28,8 +28,8 @@ Recognised. Known. You’re beginning to make waves.
 
 You’ve built structure, claimed turf, and gained real presence.
 
-* 15-member roster cap
-* 12-member hostile cap
+* 20-member roster cap
+* 16-member hostile cap
 * Custom MLO (Gang HQ, hideout, or storefront)
 * 5 custom clothing pieces plus One accessory pieces (no jewlery)
 * Up to 2 approved colourways per clothing piece (All Colourways must include your groups main colour)
@@ -38,8 +38,8 @@ You’ve built structure, claimed turf, and gained real presence.
 
 Top tier. Feared and respected. You don’t just operate in the city — you help shape it.
 
-* 20-member roster cap
-* 16-member hostile cap
+* 26-member roster cap
+* 20-member hostile cap
 * Larger stash within custom MLO
 * Custom Gang vehicle of own choosing
 * Heli garage for a fee
